@@ -1,0 +1,6 @@
+{
+  "name": "EcoHostel - Smart Inclusive & Sustainable Hostel Management",
+  "description": "Enterprise-grade Smart Hostel Management System featuring role-based access, room allocation, digital gate passes, accessibility accommodations, eco-sustainability analytics, and comprehensive UML & OOAD architectural blueprints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
